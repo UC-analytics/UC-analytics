@@ -2,8 +2,6 @@
 
 <img width="2752" height="1536" alt="Background photo- purple pyjamas" src="https://github.com/user-attachments/assets/d1aef3f8-0cf7-497a-ab79-aeecaa7ea8a1" />
 
-### :hammer_and_wrench: Financial Data Analysis | SQL • Python • Excel • Power BI | Financial Analytics • Business Intelligence • Data Visualization
-
 I am a **Financial Data Analyst** who is invested in transforming raw data into meaningful insights that support **financial performance, business strategy, and data-driven decision-making**. I combine **domain knowledge with data analytics and AI automation** to clean, analyze, visualize, interpret and communicate complex data.
 
 ## :brain: What I Work With
