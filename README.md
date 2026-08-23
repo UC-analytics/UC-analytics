@@ -1,4 +1,4 @@
-## Hi, I am Uchechukwu 	:wave: :woman_technologist:
+## :woman_technologist: Hi, I am Uchechukwu :wave:
 
 <img width="2752" height="1536" alt="Background photo- purple pyjamas" src="https://github.com/user-attachments/assets/d1aef3f8-0cf7-497a-ab79-aeecaa7ea8a1" />
 
