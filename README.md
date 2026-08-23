@@ -1,6 +1,6 @@
 ## :woman_technologist: Hi, I am Uchechukwu :wave:
 
-<img width="2752" height="1536" alt="Background photo- purple pyjamas" src="https://github.com/user-attachments/assets/d1aef3f8-0cf7-497a-ab79-aeecaa7ea8a1" />
+![Header](./[<img width="2752" height="1536" alt="Background photo- purple pyjamas" src="https://github.com/user-attachments/assets/d1aef3f8-0cf7-497a-ab79-aeecaa7ea8a1" />])
 
 I am a **Financial Data Analyst** who is invested in transforming raw data into meaningful insights that support **financial performance, business strategy, and data-driven decision-making**. I combine **domain knowledge with data analytics and AI automation** to clean, analyze, visualize, interpret and communicate complex data.
 
@@ -53,6 +53,3 @@ I am open to connecting with fellow analysts, finance professionals, data teams,
 - Sharing updates on [LinkedIn](www.linkedin.com/in/uchechukwu-okwudili-a7437933a)
 
 > **Good decisions start with good questions, and good questions start with good data.**
-> “You can have data without information, but you cannot have information without data.” – Daniel Keys Moran
-
- 
