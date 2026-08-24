@@ -1,7 +1,6 @@
 ## :woman_technologist: Hi, I am Uchechukwu :wave:
 
-![Header](./[<img width="2125" height="575" alt="github-header-banner" src="https://github.com/user-attachments/assets/303c53fb-4952-4e66-95c5-dbdd17ce2f3f" />
-])
+<img width="2125" height="575" alt="github-header-banner" src="https://github.com/user-attachments/assets/70468cec-3db2-4ec9-918a-d37c325b7b5a" />
 
 I am a **Financial Data Analyst** who is invested in transforming raw data into meaningful insights that support **financial performance, business strategy, and data-driven decision-making**. I combine **domain knowledge with data analytics and AI automation** to clean, analyze, visualize, interpret and communicate complex data.
 
