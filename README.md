@@ -2,8 +2,11 @@
 
 <img width="2125" height="575" alt="github-header-banner (1)" src="https://github.com/user-attachments/assets/076fddc9-24ed-4d2e-b32f-4f59f097d2a3" />
 
+---
 
 I am a **Financial Data Analyst** who is invested in transforming raw data into meaningful insights that support **financial performance, business strategy, and data-driven decision-making**. I combine **domain knowledge with data analytics and AI automation** to clean, analyze, visualize, interpret and communicate complex data.
+
+---
 
 ## :brain: What I Work With
 
@@ -36,6 +39,8 @@ I am a **Financial Data Analyst** who is invested in transforming raw data into 
 * Reporting automation
 * Workflow automation
 
+---
+
 ## 📊 What You Will Find Here
 
 My repositories showcase practical projects involving:
@@ -46,6 +51,8 @@ My repositories showcase practical projects involving:
 * Data cleaning and transformation
 
 I focus on projects that answer real business questions and proffer insights to practical solutions, rather than simply demonstrating software features. I am constantly developing my skills across finance, business, data science and AI in order to create analytical solutions that move beyond interpreting data ("here is what the data says") and toward what should be done based on that information ("here is what we should do next")
+
+---
 
 ### 📫 Let's Connect
 
