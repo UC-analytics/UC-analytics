@@ -1,10 +1,11 @@
 ## :woman_technologist: Hi, I am Uchechukwu :wave:
 
-<img width="2125" height="575" alt="github-header-banner (1)" src="https://github.com/user-attachments/assets/076fddc9-24ed-4d2e-b32f-4f59f097d2a3" />
+<img width="2125" height="575" alt="github-header-banner (1)" src="https://github.com/user-attachments/assets/9399de94-6e4d-41ee-99f6-c5d75c6e6944" />
+
 
 ---
 
-I am a **Financial Data Analyst** who is invested in transforming raw data into meaningful insights that support **financial performance, business strategy, and data-driven decision-making**. I combine **domain knowledge with data analytics and AI automation** to clean, analyze, visualize, interpret and communicate complex data.
+I am a **Business Analyst** who is invested in transforming raw data into meaningful insights that support **financial performance, business strategy, and data-driven decision-making**. I combine **domain knowledge with data analytics** to clean, analyze, visualize, interpret and communicate complex data.
 
 ---
 
