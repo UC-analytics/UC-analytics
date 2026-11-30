@@ -1,6 +1,7 @@
 ## :woman_technologist: Hi, I am Uchechukwu :wave:
 
-<img width="2125" height="575" alt="github-header-banner (1)" src="https://github.com/user-attachments/assets/9399de94-6e4d-41ee-99f6-c5d75c6e6944" />
+<img width="2125" height="575" alt="github-header-banner (7)" src="https://github.com/user-attachments/assets/adae0ccf-92aa-48fc-ad20-66f961270b89" />
+
 
 
 ---
